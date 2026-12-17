@@ -29,6 +29,7 @@ h1, h2, h3, h4, h5 {
   gap: 10px;
   flex-shrink: 0;
 }
+#navbar-logo { display: flex; align-items: center; }
 #navbar img { height: 35px; margin-right: 0; }
 #navbar span {
   font-family: 'Oswald', sans-serif;

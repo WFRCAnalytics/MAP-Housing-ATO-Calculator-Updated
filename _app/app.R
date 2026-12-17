@@ -418,7 +418,13 @@ toggleOnlyLayer <- function(inputId, label) {
 ui <- bslib::page_navbar(
   title = shiny::div(
     style = "display: flex; align-items: center;",
-    shiny::img(src = "logo.png", style = "height:35px; margin-right:10px;"),
+    shiny::a(
+      href = "https://wfrc.utah.gov",
+      title = "Wasatch Front Regional Council",
+      `aria-label` = "Wasatch Front Regional Council home page",
+      style = "display: flex; align-items: center;",
+      shiny::img(src = "logo.png", alt = "WFRC logo", style = "height:35px; margin-right:10px;")
+    ),
     "Wasatch Front Housing Site Evaluator"
   ),
   theme = bslib::bs_theme(preset = "flatly"),
