@@ -1,6 +1,13 @@
 <template>
   <nav id="navbar">
-    <img :src="logoUrl" alt="WFRC" />
+    <a
+      id="navbar-logo"
+      href="https://wfrc.utah.gov"
+      title="Wasatch Front Regional Council"
+      aria-label="Wasatch Front Regional Council home page"
+    >
+      <img :src="logoUrl" alt="WFRC" />
+    </a>
     <span>Wasatch Front Housing Site Evaluator</span>
     <div id="navbar-links">
       <a
